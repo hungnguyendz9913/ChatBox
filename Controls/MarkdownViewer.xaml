@@ -1,14 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Page
-    x:Class="ChatBox.Views.StartPage"
+<UserControl
+    x:Class="ChatBox.Controls.MarkdownViewer"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:local="using:ChatBox.Views"
+    xmlns:local="using:ChatBox.Controls"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     mc:Ignorable="d">
 
-    <Grid>
+    <WebView2 x:Name="MarkdownWebView" 
+              DefaultBackgroundColor="Transparent"
+              HorizontalAlignment="Stretch"
+              VerticalAlignment="Top"
+              Height="30"/>
+</UserControl>
 
-    </Grid>
-</Page>

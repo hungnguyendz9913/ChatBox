@@ -1,45 +1,72 @@
-﻿using Microsoft.UI.Xaml;
-using Microsoft.UI.Xaml.Controls;
-using Windows.Storage; // LocalSettings
+﻿using Microsoft.UI.Xaml.Controls;
+using Microsoft.UI.Xaml.Input;
 using ChatBox.Services;
 using ChatBox.ViewModels;
+using System.Threading.Tasks;
+using System;
 
 namespace ChatBox.Views
 {
     public sealed partial class ChatPage : Page
     {
-        private const string EndpointKey = "Endpoint";
-        private const string ModelKey = "Model";
-        private readonly ApplicationDataContainer _ls = ApplicationData.Current.LocalSettings;
-
-        private readonly Ollama _ollama = new(); // tạm tạo trong Page
+        private readonly Ollama _ollama;
+        private readonly ChatViewModel _chatViewModel;
+        private readonly ConfigurationViewModel _configViewModel;
 
         public ChatPage()
         {
             InitializeComponent();
 
-            var endpoint = (_ls.Values[EndpointKey] as string) ?? "http://127.0.0.1:11434";
-            var model = (_ls.Values[ModelKey] as string) ?? "gpt-oss:20b";
+            // Initialize services
+            var settingsService = new LocalSettingsService();
+            _ollama = new Ollama();
 
-            EndpointBox.Text = endpoint;
-            ModelBox.Text = model;
+            // Initialize ViewModels
+            _configViewModel = new ConfigurationViewModel(settingsService, _ollama);
+            _chatViewModel = new ChatViewModel(_ollama, message =>
+            {
+                // Show error in chat ViewModel through config notification
+                _configViewModel.IsSuccess = false;
+                _configViewModel.NotificationMessage = message;
+                _configViewModel.IsNotificationVisible = true;
+            });
 
-            _ollama.Endpoint = endpoint;
-            _ollama.Model = model;
+            // Set DataContext (for chat messages)
+            DataContext = _chatViewModel;
 
-            DataContext = new ChatViewModel(_ollama);
+            // Subscribe to collection changes for auto-scroll
+            _chatViewModel.Messages.CollectionChanged += Messages_CollectionChanged;
         }
 
-        private void SaveConfig_Click(object sender, RoutedEventArgs e)
+        private async void Messages_CollectionChanged(object? sender, System.Collections.Specialized.NotifyCollectionChangedEventArgs e)
         {
-            var endpoint = EndpointBox.Text.Trim();
-            var model = ModelBox.Text.Trim();
+            // Auto scroll to bottom when new message is added
+            // Use multiple attempts with delays to ensure WebView2 content is rendered
+            await ScrollToBottomWithRetryAsync();
+        }
 
-            _ls.Values[EndpointKey] = endpoint;
-            _ls.Values[ModelKey] = model;
+        private async Task ScrollToBottomWithRetryAsync()
+        {
+            // Retry multiple times with increasing delays to ensure content is fully loaded
+            var delays = new[] { 50, 100, 200, 300, 500 };
+            
+            foreach (var delay in delays)
+            {
+                await Task.Delay(delay);
+                
+                // Scroll to bottom with smooth animation
+                ChatScroller.ChangeView(null, ChatScroller.ScrollableHeight, null, disableAnimation: false);
+            }
+        }
 
-            _ollama.Endpoint = endpoint;
-            _ollama.Model = model;
+        private void SendMessage_KeyboardAccelerator(KeyboardAccelerator sender, KeyboardAcceleratorInvokedEventArgs args)
+        {
+            // Handle keyboard shortcut (UI-specific logic)
+            if (_chatViewModel.SendCommand?.CanExecute(null) == true)
+            {
+                _chatViewModel.SendCommand.Execute(null);
+                args.Handled = true;
+            }
         }
     }
 }

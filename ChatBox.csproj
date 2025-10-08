@@ -14,7 +14,7 @@
   </PropertyGroup>
   <ItemGroup>
     <None Remove="Views\ChatPage.xaml" />
-    <None Remove="Views\StartPage.xaml" />
+    <None Remove="Controls\MarkdownViewer.xaml" />
   </ItemGroup>
 
   <ItemGroup>
@@ -40,6 +40,7 @@
     <ProjectCapability Include="Msix" />
   </ItemGroup>
   <ItemGroup>
+    <PackageReference Include="Markdig" Version="0.42.0" />
     <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.26100.6584" />
     <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.8.250916003" />
   </ItemGroup>
@@ -49,7 +50,7 @@
     </Page>
   </ItemGroup>
   <ItemGroup>
-    <Page Update="Views\StartPage.xaml">
+    <Page Update="Controls\MarkdownViewer.xaml">
       <Generator>MSBuild:Compile</Generator>
     </Page>
   </ItemGroup>
