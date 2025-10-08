@@ -1,0 +1,1 @@
+D:\subject\LapTrinhWindow\BTVN03\ChatBox\ChatBox.csproj;x64
