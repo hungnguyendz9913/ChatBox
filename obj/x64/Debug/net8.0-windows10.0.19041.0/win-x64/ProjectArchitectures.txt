@@ -1,1 +1,1 @@
-D:\UNI\LTWin\ChatBox\ChatBox.csproj;x64
+D:\subject\LapTrinhWindow\BTVN03\ChatBox\ChatBox.csproj;x64

@@ -13,6 +13,15 @@
         <converters:RoleToUserVisibilityConverter x:Key="RoleToUserVisibilityConverter"/>
         <converters:BoolToSeverityConverter x:Key="BoolToSeverityConverter"/>
         <converters:BoolToTitleConverter x:Key="BoolToTitleConverter"/>
+        <Style TargetType="TextBlock">
+            <Setter Property="Foreground" Value="{ThemeResource TextFillColorPrimaryBrush}"/>
+        </Style>
+        <Style TargetType="Run">
+            <Setter Property="Foreground" Value="{ThemeResource TextFillColorPrimaryBrush}"/>
+        </Style>
+        <Style TargetType="Hyperlink">
+            <Setter Property="Foreground" Value="{ThemeResource AccentTextFillColorPrimaryBrush}"/>
+        </Style>
     </Page.Resources>
 
     <Grid RowDefinitions="Auto,Auto,*,Auto" Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
@@ -29,7 +38,7 @@
                 <ColumnDefinition Width="*"/>
                 <ColumnDefinition Width="Auto"/>
             </Grid.ColumnDefinitions>
-            
+
             <!-- App Title -->
             <StackPanel Grid.Column="0" Orientation="Horizontal" Spacing="12" VerticalAlignment="Center">
                 <FontIcon Glyph="&#xE8F2;" FontSize="24" Foreground="{ThemeResource AccentFillColorDefaultBrush}"/>
@@ -38,7 +47,7 @@
                           FontWeight="SemiBold" 
                           VerticalAlignment="Center"/>
             </StackPanel>
-            
+
             <!-- Config Section -->
             <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="8"
                         DataContext="{x:Bind _configViewModel, Mode=OneTime}">
@@ -72,95 +81,96 @@
                  CornerRadius="8"/>
 
         <!-- Chat Messages Area -->
-            <ScrollViewer Grid.Row="2" 
+        <ScrollViewer Grid.Row="2" 
                           VerticalScrollBarVisibility="Auto" 
                           x:Name="ChatScroller"
                           Padding="16,8">
-                <ItemsControl ItemsSource="{Binding Messages}">
-                    <ItemsControl.ItemTemplate>
-                        <DataTemplate x:DataType="models:ChatModel">
-                            <Grid Margin="0,4,0,12">
-                                <!-- Assistant Message (Left-aligned) -->
-                                <Grid HorizontalAlignment="Left" 
+            <ItemsControl ItemsSource="{Binding Messages}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate x:DataType="models:ChatModel">
+                        <Grid Margin="0,4,0,12">
+                            <!-- Assistant Message (Left-aligned) -->
+                            <Grid HorizontalAlignment="Left" 
                                       MaxWidth="900"
                                       Visibility="{x:Bind Role, Converter={StaticResource RoleToMarkdownVisibilityConverter}}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto"/>
-                                        <ColumnDefinition Width="850" MinWidth="400"/>
-                                    </Grid.ColumnDefinitions>
-                                    
-                                    <!-- Avatar Left -->
-                                    <Border Grid.Column="0"
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="850" MinWidth="400"/>
+                                </Grid.ColumnDefinitions>
+
+                                <!-- Avatar Left -->
+                                <Border Grid.Column="0"
                                             Width="32" Height="32" 
                                             CornerRadius="16"
                                             Margin="0,0,12,0"
                                             VerticalAlignment="Top">
-                                        <Border.Background>
-                                            <SolidColorBrush Color="{x:Bind Role, Converter={StaticResource RoleToColorConverter}}"/>
-                                        </Border.Background>
-                                        <FontIcon Glyph="{x:Bind Role, Converter={StaticResource RoleToIconConverter}}" 
+                                    <Border.Background>
+                                        <SolidColorBrush Color="{x:Bind Role, Converter={StaticResource RoleToColorConverter}}"/>
+                                    </Border.Background>
+                                    <FontIcon Glyph="{x:Bind Role, Converter={StaticResource RoleToIconConverter}}" 
                                                   FontSize="14" Foreground="White"
                                                   HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                                    </Border>
-                                    
-                                    <!-- Content Right -->
-                                    <StackPanel Grid.Column="1">
-                                        <TextBlock Text="{x:Bind Role}" 
+                                </Border>
+
+                                <!-- Content Right -->
+                                <StackPanel Grid.Column="1">
+                                    <TextBlock Text="{x:Bind Role}" 
                                                    Foreground="{ThemeResource TextFillColorSecondaryBrush}" 
                                                    FontSize="12" FontWeight="SemiBold" Margin="0,0,0,6"/>
-                                        <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" 
+                                    <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" 
                                                 CornerRadius="8" Padding="4"
                                                 BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
                                                 BorderThickness="1">
-                                            <controls:MarkdownViewer Markdown="{x:Bind Content}"/>
-                                        </Border>
-                                    </StackPanel>
-                                </Grid>
-                                
-                                <!-- User Message (Right-aligned) -->
-                                <Grid HorizontalAlignment="Right" 
+                                        <controls:MarkdownViewer Markdown="{x:Bind Content}"
+                                                                 />
+                                    </Border>
+                                </StackPanel>
+                            </Grid>
+
+                            <!-- User Message (Right-aligned) -->
+                            <Grid HorizontalAlignment="Right" 
                                       MaxWidth="700"
                                       Visibility="{x:Bind Role, Converter={StaticResource RoleToUserVisibilityConverter}}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="*" MaxWidth="650"/>
-                                        <ColumnDefinition Width="Auto"/>
-                                    </Grid.ColumnDefinitions>
-                                    
-                                    <!-- Content Left -->
-                                    <StackPanel Grid.Column="0">
-                                        <TextBlock Text="{x:Bind Role}" 
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" MaxWidth="650"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+
+                                <!-- Content Left -->
+                                <StackPanel Grid.Column="0">
+                                    <TextBlock Text="{x:Bind Role}" 
                                                    Foreground="{ThemeResource TextFillColorSecondaryBrush}" 
                                                    FontSize="12" FontWeight="SemiBold" Margin="0,0,0,6"
                                                    HorizontalAlignment="Right"/>
-                                        <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" 
+                                    <Border Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" 
                                                 CornerRadius="8" Padding="4"
                                                 BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
                                                 BorderThickness="1">
-                                            <TextBlock Text="{x:Bind Content}" 
+                                        <TextBlock Text="{x:Bind Content}" 
                                                        TextWrapping="Wrap" FontSize="14"
                                                        IsTextSelectionEnabled="True" Margin="8"/>
-                                        </Border>
-                                    </StackPanel>
-                                    
-                                    <!-- Avatar Right -->
-                                    <Border Grid.Column="1"
+                                    </Border>
+                                </StackPanel>
+
+                                <!-- Avatar Right -->
+                                <Border Grid.Column="1"
                                             Width="32" Height="32" 
                                             CornerRadius="16"
                                             Margin="12,0,0,0"
                                             VerticalAlignment="Top">
-                                        <Border.Background>
-                                            <SolidColorBrush Color="{x:Bind Role, Converter={StaticResource RoleToColorConverter}}"/>
-                                        </Border.Background>
-                                        <FontIcon Glyph="{x:Bind Role, Converter={StaticResource RoleToIconConverter}}" 
+                                    <Border.Background>
+                                        <SolidColorBrush Color="{x:Bind Role, Converter={StaticResource RoleToColorConverter}}"/>
+                                    </Border.Background>
+                                    <FontIcon Glyph="{x:Bind Role, Converter={StaticResource RoleToIconConverter}}" 
                                                   FontSize="14" Foreground="White"
                                                   HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                                    </Border>
-                                </Grid>
+                                </Border>
                             </Grid>
-                        </DataTemplate>
-                    </ItemsControl.ItemTemplate>
-                </ItemsControl>
-            </ScrollViewer>
+                        </Grid>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
 
         <!-- Input Area -->
         <Grid Grid.Row="3" 
@@ -174,7 +184,7 @@
                 <ColumnDefinition Width="*"/>
                 <ColumnDefinition Width="Auto"/>
             </Grid.ColumnDefinitions>
-            
+
             <!-- Multi-line TextBox with wrap support -->
             <TextBox Grid.Column="0"
                      x:Name="PromptTextBox"
@@ -192,7 +202,7 @@
                                        Invoked="SendMessage_KeyboardAccelerator"/>
                 </TextBox.KeyboardAccelerators>
             </TextBox>
-            
+
             <!-- Send Button -->
             <Button Grid.Column="1" 
                     Command="{Binding SendCommand}" 

@@ -3,44 +3,24 @@
   "WorkspaceRootPath": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|d:\\subject\\laptrinhwindow\\btvn03\\chatbox\\viewmodels\\chatviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|solutionrelative:viewmodels\\chatviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|d:\\subject\\laptrinhwindow\\btvn03\\chatbox\\views\\chatpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|solutionrelative:views\\chatpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|d:\\subject\\laptrinhwindow\\btvn03\\chatbox\\models\\chatmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|solutionrelative:models\\chatmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|d:\\subject\\laptrinhwindow\\btvn03\\chatbox\\controls\\markdownviewer.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|solutionrelative:controls\\markdownviewer.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|d:\\subject\\laptrinhwindow\\btvn03\\chatbox\\controls\\markdownviewer.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|solutionrelative:controls\\markdownviewer.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|d:\\subject\\laptrinhwindow\\btvn03\\chatbox\\views\\chatpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|solutionrelative:views\\chatpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|d:\\subject\\laptrinhwindow\\btvn03\\chatbox\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|solutionrelative:viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|d:\\subject\\laptrinhwindow\\btvn03\\chatbox\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|solutionrelative:viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|d:\\subject\\laptrinhwindow\\btvn03\\chatbox\\services\\ollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|solutionrelative:services\\ollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|d:\\subject\\laptrinhwindow\\btvn03\\chatbox\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|d:\\subject\\laptrinhwindow\\btvn03\\chatbox\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|d:\\subject\\laptrinhwindow\\btvn03\\chatbox\\views\\startpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|solutionrelative:views\\startpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|d:\\subject\\laptrinhwindow\\btvn03\\chatbox\\converters\\roletovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45EE3B37-FE30-48D5-A8E2-77EA50E304CC}|ChatBox.csproj|solutionrelative:converters\\roletovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,85 +30,57 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "BaseViewModel.cs",
-              "DocumentMoniker": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\ViewModels\\BaseViewModel.cs",
-              "RelativeDocumentMoniker": "ViewModels\\BaseViewModel.cs",
-              "ToolTip": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\ViewModels\\BaseViewModel.cs",
-              "RelativeToolTip": "ViewModels\\BaseViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T03:18:24.362Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ChatViewModel.cs",
-              "DocumentMoniker": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\ViewModels\\ChatViewModel.cs",
-              "RelativeDocumentMoniker": "ViewModels\\ChatViewModel.cs",
-              "ToolTip": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\ViewModels\\ChatViewModel.cs",
-              "RelativeToolTip": "ViewModels\\ChatViewModel.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBYAAABNAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T03:11:32.54Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "ChatPage.xaml.cs",
-              "DocumentMoniker": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Views\\ChatPage.xaml.cs",
-              "RelativeDocumentMoniker": "Views\\ChatPage.xaml.cs",
-              "ToolTip": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Views\\ChatPage.xaml.cs",
-              "RelativeToolTip": "Views\\ChatPage.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABGAAAAAAAAAA==",
+              "Title": "MarkdownViewer.xaml.cs",
+              "DocumentMoniker": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Controls\\MarkdownViewer.xaml.cs",
+              "RelativeDocumentMoniker": "Controls\\MarkdownViewer.xaml.cs",
+              "ToolTip": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Controls\\MarkdownViewer.xaml.cs",
+              "RelativeToolTip": "Controls\\MarkdownViewer.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T03:08:31.339Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "OllamaService.cs",
-              "DocumentMoniker": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Services\\OllamaService.cs",
-              "RelativeDocumentMoniker": "Services\\OllamaService.cs",
-              "ToolTip": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Services\\OllamaService.cs",
-              "RelativeToolTip": "Services\\OllamaService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T03:05:48.721Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "RelayCommand.cs",
-              "DocumentMoniker": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\ViewModels\\RelayCommand.cs",
-              "RelativeDocumentMoniker": "ViewModels\\RelayCommand.cs",
-              "ToolTip": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\ViewModels\\RelayCommand.cs",
-              "RelativeToolTip": "ViewModels\\RelayCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T03:15:59.361Z",
+              "WhenOpened": "2025-10-09T05:48:33.989Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ChatModel.cs",
-              "DocumentMoniker": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Models\\ChatModel.cs",
-              "RelativeDocumentMoniker": "Models\\ChatModel.cs",
-              "ToolTip": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Models\\ChatModel.cs",
-              "RelativeToolTip": "Models\\ChatModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA7AAAAAAAAAA==",
+              "Title": "MarkdownViewer.xaml",
+              "DocumentMoniker": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Controls\\MarkdownViewer.xaml",
+              "RelativeDocumentMoniker": "Controls\\MarkdownViewer.xaml",
+              "ToolTip": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Controls\\MarkdownViewer.xaml",
+              "RelativeToolTip": "Controls\\MarkdownViewer.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-09T05:48:24.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatPage.xaml.cs",
+              "DocumentMoniker": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Views\\ChatPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\ChatPage.xaml.cs",
+              "ToolTip": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Views\\ChatPage.xaml.cs",
+              "RelativeToolTip": "Views\\ChatPage.xaml.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAwD0AAABdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T03:02:33.356Z",
+              "WhenOpened": "2025-10-09T05:20:17.653Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RoleToVisibilityConverter.cs",
+              "DocumentMoniker": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Converters\\RoleToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "Converters\\RoleToVisibilityConverter.cs",
+              "ToolTip": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Converters\\RoleToVisibilityConverter.cs",
+              "RelativeToolTip": "Converters\\RoleToVisibilityConverter.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAwA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:11:15.507Z"
             },
             {
               "$type": "Document",
@@ -138,49 +90,9 @@
               "RelativeDocumentMoniker": "Views\\ChatPage.xaml",
               "ToolTip": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Views\\ChatPage.xaml",
               "RelativeToolTip": "Views\\ChatPage.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABfAAAAAAAAAA==",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAHsAAABcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-08T03:01:53.446Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\App.xaml.cs",
-              "RelativeDocumentMoniker": "App.xaml.cs",
-              "ToolTip": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\App.xaml.cs",
-              "RelativeToolTip": "App.xaml.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAtwB8AAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T13:42:37.738Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "App.xaml",
-              "DocumentMoniker": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\App.xaml",
-              "RelativeDocumentMoniker": "App.xaml",
-              "ToolTip": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\App.xaml",
-              "RelativeToolTip": "App.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-08T03:07:42.991Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "StartPage.xaml",
-              "DocumentMoniker": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Views\\StartPage.xaml",
-              "RelativeDocumentMoniker": "Views\\StartPage.xaml",
-              "ToolTip": "D:\\subject\\LapTrinhWindow\\BTVN03\\ChatBox\\Views\\StartPage.xaml",
-              "RelativeToolTip": "Views\\StartPage.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-08T03:01:42.804Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-09T02:07:35.806Z"
             }
           ]
         }

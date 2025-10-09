@@ -262,14 +262,9 @@ D:\subject\LapTrinhWindow\BTVN03\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.
 D:\subject\LapTrinhWindow\BTVN03\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\.winmd_cache\$Microsoft.Web.WebView2.Core.winmd_638789222360000000.json
 D:\subject\LapTrinhWindow\BTVN03\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Views\ChatPage.g.i.cs
 D:\subject\LapTrinhWindow\BTVN03\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Views\ChatPage.g.cs
-D:\subject\LapTrinhWindow\BTVN03\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Views\StartPage.g.i.cs
-D:\subject\LapTrinhWindow\BTVN03\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Views\StartPage.g.cs
 D:\subject\LapTrinhWindow\BTVN03\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Views\ChatPage.xaml
-D:\subject\LapTrinhWindow\BTVN03\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Views\StartPage.xaml
 D:\subject\LapTrinhWindow\BTVN03\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Views\ChatPage.xbf
-D:\subject\LapTrinhWindow\BTVN03\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Views\StartPage.xbf
 D:\subject\LapTrinhWindow\BTVN03\ChatBox\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Views\ChatPage.xbf
-D:\subject\LapTrinhWindow\BTVN03\ChatBox\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Views\StartPage.xbf
 D:\UNI\LTWin\ChatBox\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\ChatBox.exe
 D:\UNI\LTWin\ChatBox\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\App.xbf
 D:\UNI\LTWin\ChatBox\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Views\ChatPage.xbf
@@ -544,3 +539,10 @@ D:\UNI\LTWin\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Controls\M
 D:\UNI\LTWin\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Controls\MarkdownViewer.g.cs
 D:\UNI\LTWin\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Controls\MarkdownViewer.xaml
 D:\UNI\LTWin\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Controls\MarkdownViewer.xbf
+D:\subject\LapTrinhWindow\BTVN03\ChatBox\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Controls\MarkdownViewer.xbf
+D:\subject\LapTrinhWindow\BTVN03\ChatBox\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Markdig.dll
+D:\subject\LapTrinhWindow\BTVN03\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Controls\MarkdownViewer.g.i.cs
+D:\subject\LapTrinhWindow\BTVN03\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Controls\MarkdownViewer.g.cs
+D:\subject\LapTrinhWindow\BTVN03\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Controls\MarkdownViewer.xaml
+D:\subject\LapTrinhWindow\BTVN03\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Controls\MarkdownViewer.xbf
+D:\subject\LapTrinhWindow\BTVN03\ChatBox\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\ChatBox.sourcelink.json
