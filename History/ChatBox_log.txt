@@ -1,0 +1,10 @@
+﻿
+--- Interaction [2025-10-10 09:39:47] ---
+[USER]: 1+1
+[ASSISTANT]: 2
+--- End Interaction ---
+
+--- Interaction [2025-10-10 09:41:20] ---
+[USER]: capital of england
+[ASSISTANT]: London.
+--- End Interaction ---

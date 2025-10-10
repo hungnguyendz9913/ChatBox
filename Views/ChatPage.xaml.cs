@@ -20,10 +20,11 @@ namespace ChatBox.Views
             // Initialize services
             var settingsService = new LocalSettingsService();
             _ollama = new Ollama();
+            var chatLogService = new ChatLogService();
 
             // Initialize ViewModels
             _configViewModel = new ConfigurationViewModel(settingsService, _ollama);
-            _chatViewModel = new ChatViewModel(_ollama, message =>
+            _chatViewModel = new ChatViewModel(_ollama, chatLogService, message =>
             {
                 // Show error in chat ViewModel through config notification
                 _configViewModel.IsSuccess = false;
@@ -49,11 +50,11 @@ namespace ChatBox.Views
         {
             // Retry multiple times with increasing delays to ensure content is fully loaded
             var delays = new[] { 50, 100, 200, 300, 500 };
-            
+
             foreach (var delay in delays)
             {
                 await Task.Delay(delay);
-                
+
                 // Scroll to bottom with smooth animation
                 ChatScroller.ChangeView(null, ChatScroller.ScrollableHeight, null, disableAnimation: false);
             }

@@ -226,7 +226,7 @@ namespace ChatBox.ChatBox_XamlTypeInfo
         
         private void InitTypeTables()
         {
-            _typeNameTable = new string[35];
+            _typeNameTable = new string[36];
             _typeNameTable[0] = "Microsoft.UI.Xaml.Controls.XamlControlsResources";
             _typeNameTable[1] = "Microsoft.UI.Xaml.ResourceDictionary";
             _typeNameTable[2] = "Object";
@@ -259,11 +259,12 @@ namespace ChatBox.ChatBox_XamlTypeInfo
             _typeNameTable[29] = "Microsoft.UI.Xaml.DependencyObject";
             _typeNameTable[30] = "ChatBox.Views.ChatPage";
             _typeNameTable[31] = "Microsoft.UI.Xaml.Controls.Page";
-            _typeNameTable[32] = "Microsoft.UI.Xaml.Controls.TreeViewNode";
-            _typeNameTable[33] = "System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>";
-            _typeNameTable[34] = "Int32";
+            _typeNameTable[32] = "ChatBox.Views.StartPage";
+            _typeNameTable[33] = "Microsoft.UI.Xaml.Controls.TreeViewNode";
+            _typeNameTable[34] = "System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>";
+            _typeNameTable[35] = "Int32";
 
-            _typeTable = new global::System.Type[35];
+            _typeTable = new global::System.Type[36];
             _typeTable[0] = typeof(global::Microsoft.UI.Xaml.Controls.XamlControlsResources);
             _typeTable[1] = typeof(global::Microsoft.UI.Xaml.ResourceDictionary);
             _typeTable[2] = typeof(global::System.Object);
@@ -296,9 +297,10 @@ namespace ChatBox.ChatBox_XamlTypeInfo
             _typeTable[29] = typeof(global::Microsoft.UI.Xaml.DependencyObject);
             _typeTable[30] = typeof(global::ChatBox.Views.ChatPage);
             _typeTable[31] = typeof(global::Microsoft.UI.Xaml.Controls.Page);
-            _typeTable[32] = typeof(global::Microsoft.UI.Xaml.Controls.TreeViewNode);
-            _typeTable[33] = typeof(global::System.Collections.Generic.IList<global::Microsoft.UI.Xaml.Controls.TreeViewNode>);
-            _typeTable[34] = typeof(global::System.Int32);
+            _typeTable[32] = typeof(global::ChatBox.Views.StartPage);
+            _typeTable[33] = typeof(global::Microsoft.UI.Xaml.Controls.TreeViewNode);
+            _typeTable[34] = typeof(global::System.Collections.Generic.IList<global::Microsoft.UI.Xaml.Controls.TreeViewNode>);
+            _typeTable[35] = typeof(global::System.Int32);
         }
 
         private int LookupTypeIndexByName(string typeName)
@@ -345,7 +347,8 @@ namespace ChatBox.ChatBox_XamlTypeInfo
         private object Activate_19_InfoBar() { return new global::Microsoft.UI.Xaml.Controls.InfoBar(); }
         private object Activate_28_InfoBarTemplateSettings() { return new global::Microsoft.UI.Xaml.Controls.InfoBarTemplateSettings(); }
         private object Activate_30_ChatPage() { return new global::ChatBox.Views.ChatPage(); }
-        private object Activate_32_TreeViewNode() { return new global::Microsoft.UI.Xaml.Controls.TreeViewNode(); }
+        private object Activate_32_StartPage() { return new global::ChatBox.Views.StartPage(); }
+        private object Activate_33_TreeViewNode() { return new global::Microsoft.UI.Xaml.Controls.TreeViewNode(); }
         private void StaticInitializer_0_XamlControlsResources() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.XamlControlsResources).TypeHandle);
         private void StaticInitializer_4_WebView2() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.WebView2).TypeHandle);
         private void StaticInitializer_6_Color() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Windows.UI.Color).TypeHandle);
@@ -365,8 +368,9 @@ namespace ChatBox.ChatBox_XamlTypeInfo
         private void StaticInitializer_24_ICommand() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Windows.Input.ICommand).TypeHandle);
         private void StaticInitializer_28_InfoBarTemplateSettings() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.InfoBarTemplateSettings).TypeHandle);
         private void StaticInitializer_30_ChatPage() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::ChatBox.Views.ChatPage).TypeHandle);
-        private void StaticInitializer_32_TreeViewNode() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.TreeViewNode).TypeHandle);
-        private void StaticInitializer_33_IList() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.Generic.IList<global::Microsoft.UI.Xaml.Controls.TreeViewNode>).TypeHandle);
+        private void StaticInitializer_32_StartPage() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::ChatBox.Views.StartPage).TypeHandle);
+        private void StaticInitializer_33_TreeViewNode() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.TreeViewNode).TypeHandle);
+        private void StaticInitializer_34_IList() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.Generic.IList<global::Microsoft.UI.Xaml.Controls.TreeViewNode>).TypeHandle);
         private void MapAdd_0_XamlControlsResources(object instance, object key, object item)
         {
             var collection = (global::System.Collections.Generic.IDictionary<global::System.Object, global::System.Object>)instance;
@@ -374,7 +378,7 @@ namespace ChatBox.ChatBox_XamlTypeInfo
             var newItem = (global::System.Object)item;
             collection.Add(newKey, newItem);
         }
-        private void VectorAdd_33_IList(object instance, object item)
+        private void VectorAdd_34_IList(object instance, object item)
         {
             var collection = (global::System.Collections.Generic.ICollection<global::Microsoft.UI.Xaml.Controls.TreeViewNode>)instance;
             var newItem = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)item;
@@ -608,10 +612,18 @@ namespace ChatBox.ChatBox_XamlTypeInfo
                 xamlType = new global::ChatBox.ChatBox_XamlTypeInfo.XamlSystemBaseType(typeName, type);
                 break;
 
-            case 32:   //  Microsoft.UI.Xaml.Controls.TreeViewNode
+            case 32:   //  ChatBox.Views.StartPage
+                userType = new global::ChatBox.ChatBox_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.Controls.Page"));
+                userType.Activator = Activate_32_StartPage;
+                userType.StaticInitializer = StaticInitializer_32_StartPage;
+                userType.SetIsLocalType();
+                xamlType = userType;
+                break;
+
+            case 33:   //  Microsoft.UI.Xaml.Controls.TreeViewNode
                 userType = new global::ChatBox.ChatBox_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.DependencyObject"));
-                userType.Activator = Activate_32_TreeViewNode;
-                userType.StaticInitializer = StaticInitializer_32_TreeViewNode;
+                userType.Activator = Activate_33_TreeViewNode;
+                userType.StaticInitializer = StaticInitializer_33_TreeViewNode;
                 userType.AddMemberName("Children");
                 userType.AddMemberName("Content");
                 userType.AddMemberName("Depth");
@@ -623,15 +635,15 @@ namespace ChatBox.ChatBox_XamlTypeInfo
                 xamlType = userType;
                 break;
 
-            case 33:   //  System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>
+            case 34:   //  System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>
                 userType = new global::ChatBox.ChatBox_XamlTypeInfo.XamlUserType(this, typeName, type, null);
-                userType.StaticInitializer = StaticInitializer_33_IList;
-                userType.CollectionAdd = VectorAdd_33_IList;
+                userType.StaticInitializer = StaticInitializer_34_IList;
+                userType.CollectionAdd = VectorAdd_34_IList;
                 userType.SetIsReturnTypeStub();
                 xamlType = userType;
                 break;
 
-            case 34:   //  Int32
+            case 35:   //  Int32
                 xamlType = new global::ChatBox.ChatBox_XamlTypeInfo.XamlSystemBaseType(typeName, type);
                 break;
             }

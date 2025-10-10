@@ -1,1 +1,1 @@
-D:\UNI\LTWin\ChatBox\ChatBox.csproj;x64
+C:\Users\Admin\OneDrive\Documents\Attachments\Chatbot_proj\ChatBox\ChatBox.csproj;x64
